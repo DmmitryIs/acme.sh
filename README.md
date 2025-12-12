@@ -1,5 +1,5 @@
-# acme.sh
-Install wildcard ssl with acme.sh manually
+# Wildcard SSL with acme.sh
+Issue and install wildcard ssl with acme.sh manually
 
 1. Install acme.sh
 
